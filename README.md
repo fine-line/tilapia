@@ -36,7 +36,7 @@ If you are reading this, you are probably already aware of the AT-LP120-USB anti
 6. Calibrate: Spin your calibration disc and adjust the system. You have two ways to dial in the anti-skating force:
 	- Coarse adjustment: Add or remove brass discs on the modular counterweight.
 	- Fine adjustment: Thread the M3 inserts up or down along the screws to change the leverage of the line.
-  - Align the line geometry: Place the stylus on the middle of a record, then adjust the height of the bearing (using its M3 lock inserts) so the monofilament line runs parallel to the stationary tonearm bracket. Repeat step 6 until you are happy with the result.
+	- Align the line geometry: Place the stylus on the middle of a record, then adjust the height of the bearing (using its M3 lock inserts) so the monofilament line runs parallel to the stationary tonearm bracket. Repeat step 6 until you are happy with the result.
 
 That's pretty much it. Enjoy your turntable — and happy fishing!
 
